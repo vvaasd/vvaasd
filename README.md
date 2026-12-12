@@ -20,8 +20,8 @@
         <ul><li>Добавил сканирование штрихкодов в браузере и на Android. Настроил обновление дневника без ожидания ответа сервера и с откатом при ошибке.</li></ul>
         <p><em>React · TypeScript · TanStack Query · Capacitor · FSD</em></p>
       </td>
-      <td align="center" valign="middle" width="144">
-        <a href="./assets/vredanol.png"><img src="./assets/vredanol.png" alt="Экран сканирования продуктов во Вреда Ноль" width="108"></a>
+      <td align="center" valign="middle" width="48%">
+        <a href="./assets/vredanol.png"><img src="./assets/vredanol.png" alt="Экран сканирования продуктов во Вреда Ноль" width="180"></a>
       </td>
     </tr>
     <tr>
@@ -30,8 +30,8 @@
         <ul><li>Встроил Monaco в экран задачи и реализовал отправку решений и получение результатов проверки по WebSocket. Добавил повторную подписку на незавершённые проверки после перезагрузки страницы.</li></ul>
         <p><em>Next.js · TypeScript · Redux Toolkit · RTK Query · Ant Design · SCSS</em></p>
       </td>
-      <td align="center" valign="middle" width="144">
-        <a href="https://raw.githubusercontent.com/brain-bush/frontend/3e5a4c70e14dc09c734c9a534ca26d7f6059ae2e/docs/media/brainbush.gif"><img src="./assets/brainbush.png" alt="Задача «Эстафета» и редактор C++ в Brain Bush. Открыть демо" width="144"></a>
+      <td align="center" valign="middle" width="48%">
+        <a href="https://raw.githubusercontent.com/brain-bush/frontend/3e5a4c70e14dc09c734c9a534ca26d7f6059ae2e/docs/media/brainbush.gif"><img src="./assets/brainbush.png" alt="Задача «Эстафета» и редактор C++ в Brain Bush. Открыть демо" width="520"></a>
       </td>
     </tr>
     <tr>
@@ -40,7 +40,7 @@
         <ul><li>Настроил загрузку аудио в S3 и отслеживание статуса анализа через ML-сервис. Добавил в плеер переход к паузам и словам-паразитам по таймкодам.</li></ul>
         <p><em>Next.js · TanStack Query · PostgreSQL · Prisma ORM · S3</em></p>
       </td>
-      <td align="center" valign="middle" width="144">
+      <td align="center" valign="middle" width="48%">
         <!-- SpokenTalk: add the report and audio player screenshot here. -->
       </td>
     </tr>
@@ -50,7 +50,7 @@
         <ul><li>Реализовал преобразование схемы React Flow в модель TensorFlow.js и её обучение в браузере с обновлением интерфейса между батчами.</li></ul>
         <p><em>Next.js · React Flow · TensorFlow.js · Zustand · shadcn/ui · Tailwind CSS</em></p>
       </td>
-      <td align="center" valign="middle" width="144">
+      <td align="center" valign="middle" width="48%">
         <!-- Fabriic: add the network editor and training chart screenshot here. -->
       </td>
     </tr>
