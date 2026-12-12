@@ -21,7 +21,7 @@
         <p><em>React · TypeScript · TanStack Query · Capacitor · FSD</em></p>
       </td>
       <td align="center" valign="middle" width="48%">
-        <a href="./assets/vredanol.png"><img src="./assets/vredanol.png" alt="Экран сканирования продуктов во Вреда Ноль" width="180"></a>
+        <a href="https://raw.githubusercontent.com/vredanol/vredanol-frontend/044a64aa49cb1eb07c8d29d6853f9f74e236d3fb/docs/media/vredanol.gif"><img src="./assets/vredanol.png" alt="Упаковка тунца в мобильном сканере «Вреда Ноль». Открыть демо" width="180"></a>
       </td>
     </tr>
     <tr>
