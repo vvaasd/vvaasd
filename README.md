@@ -31,7 +31,7 @@
         <p><em>Next.js · TypeScript · Redux Toolkit · RTK Query · Ant Design · SCSS</em></p>
       </td>
       <td align="center" valign="middle" width="144">
-        <!-- Brain Bush: add the task editor and submission status screenshot here. -->
+        <a href="https://raw.githubusercontent.com/brain-bush/frontend/3e5a4c70e14dc09c734c9a534ca26d7f6059ae2e/docs/media/brainbush.gif"><img src="./assets/brainbush.png" alt="Задача «Эстафета» и редактор C++ в Brain Bush. Открыть демо" width="144"></a>
       </td>
     </tr>
     <tr>
