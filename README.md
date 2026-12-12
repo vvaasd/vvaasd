@@ -41,7 +41,7 @@
         <p><em>Next.js · TanStack Query · PostgreSQL · Prisma ORM · S3</em></p>
       </td>
       <td align="center" valign="middle" width="48%">
-        <!-- SpokenTalk: add the report and audio player screenshot here. -->
+        <a href="https://raw.githubusercontent.com/vvaasd/spoken-talk/86e1c3cc9b317b7b97c52937491d92286617179d/docs/media/spokentalk.gif"><img src="./assets/spokentalk.png" alt="Аудиоплеер СпокенТока с отмеченными паузами и словами-паразитами. Открыть демо" width="520"></a>
       </td>
     </tr>
     <tr>
@@ -51,7 +51,7 @@
         <p><em>Next.js · React Flow · TensorFlow.js · Zustand · shadcn/ui · Tailwind CSS</em></p>
       </td>
       <td align="center" valign="middle" width="48%">
-        <!-- Fabriic: add the network editor and training chart screenshot here. -->
+        <a href="https://raw.githubusercontent.com/vvaasd/fabriic/270eee066ae47cbc80ab8b34da7265ec84d128f6/docs/media/fabriic.gif"><img src="./assets/fabriic.png" alt="Редактор ФабрИИка со схемой распознавания цифр и настройками плотного слоя. Открыть демо" width="520"></a>
       </td>
     </tr>
   </tbody>
